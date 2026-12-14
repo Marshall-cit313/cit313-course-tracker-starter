@@ -1,0 +1,20 @@
+{
+  "name": "CIT 313 Course Tracker",
+  "image": "mcr.microsoft.com/devcontainers/php:8.5",
+  "forwardPorts": [
+    3000
+  ],
+  "portsAttributes": {
+    "3000": {
+      "label": "Course Tracker",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "bmewburn.vscode-intelephense-client"
+      ]
+    }
+  }
+}

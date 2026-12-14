@@ -1,0 +1,8 @@
+# Optional: run on your own computer with Docker Desktop. Open http://localhost:8080
+services:
+  web:
+    image: php:8.3-apache
+    ports:
+      - "8080:80"
+    volumes:
+      - .:/var/www/html
